@@ -1,8 +1,8 @@
 # World News — Saturday 28 November 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/kijanginova88/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/kijanginova88/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A one-page newspaper front page summing up 28 November 2026 in a single image: six stories that defined the day, from a deadly school depot blast in Afghanistan and a record drone night over the Black Sea to elections in Taiwan and Victoria, drawn as a classic broadsheet with a lead story, a 2×2 grid, and a bottom strip.
 
